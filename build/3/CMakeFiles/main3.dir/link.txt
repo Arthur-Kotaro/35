@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/main3.dir/link.d CMakeFiles/main3.dir/src/main3.cpp.o -o main3
